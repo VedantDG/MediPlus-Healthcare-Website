@@ -1,0 +1,67 @@
+.improve-your-health .col-xl-4{width:90%;margin-bottom: 5% auto;}
+.improve-your-health i{font-size: 40px;color: var(--btn-color);}
+.improve-your-health .col-xl-4{margin-bottom: 50px;}
+.appointment{
+    padding-top: 90px;
+    padding-bottom: 90px;   
+}
+
+.appointment-upper{
+    width: 50%;
+    margin: auto;
+}
+.appointment-lower input,select{height: 55px;}
+.appointment-lower .row{margin-top: 2px;margin-bottom: 20px;}
+.appointment-lower button{background-color: var(--btn-color);}
+
+/* Cleanliness Slider Styles */
+.cleanliness-slider {
+    padding: 20px 0;
+    margin-bottom: 50px;
+}
+
+.cleanliness-slider .slick-slide {
+    padding: 0 15px;
+}
+
+.cleanliness-slider .slick-slide img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cleanliness-slider .slick-dots {
+    bottom: -30px;
+}
+
+.cleanliness-slider .slick-dots li button:before {
+    font-size: 12px;
+    color: var(--btn-color);
+}
+
+.cleanliness-slider .slick-dots li.slick-active button:before {
+    color: var(--btn-color);
+}
+
+.cleanliness-slider .slick-prev,
+.cleanliness-slider .slick-next {
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+}
+
+.cleanliness-slider .slick-prev:before,
+.cleanliness-slider .slick-next:before {
+    font-size: 40px;
+    color: var(--btn-color);
+}
+
+.cleanliness-slider .slick-prev {
+    left: -50px;
+}
+
+.cleanliness-slider .slick-next {
+    right: -50px;
+}

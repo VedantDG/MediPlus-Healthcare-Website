@@ -1,0 +1,7 @@
+.improve-your-health{ margin-top: 90px;}
+.improve-your-health i{font-size: 40px;color: var(--btn-color);}
+.improve-your-health .col-xl-4{margin-bottom: 50px;}
+
+.your-health li::before{content: "\f0da";font-family: FontAwesome; display: inline-block; background-color: var(--btn-color);color: #fff; width: 20px; height: 20px;border-radius: 50%; text-align: center;}
+.your-health li a{display: inline-block;}
+.your-health img{height: 350px;}

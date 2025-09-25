@@ -1,0 +1,14 @@
+.newsletter{background-color: #edf2ff ;
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.newsletter h2,.appointment h2{font-size: 24px;
+    color: var(--heading);}
+
+.newsletter p,.appointment p{
+    color: var(--text);
+}
+
+.newsletter-text{height: 60px !important;}
+.newsletter button{height: 60px !important;width: 200px;border-radius: 5px !important; }

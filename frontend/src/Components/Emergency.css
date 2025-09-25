@@ -1,0 +1,25 @@
+.btn-medical,.contact-now,.learn-more-1{
+    width: 200px;
+    height: 55px;
+    background-color: var(--btn-color);
+    color: #fff;
+    border: 0;
+    border-radius: 5px;
+    padding:0 10px;
+}
+
+.contact-now{background-color: #fff; color: var(--btn-color);}
+
+.learn-more-1{border: 1px solid #fff;background: none;color: #fff;}
+
+.emergency-medical{
+    background:url(../images/call-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.emergency-medical-div{ background: rgba(23, 105, 186, 0.8);}
+.emergency-medical-div-inner{width: 50%;margin: auto;}
+.emergency-medical-div-inner h2{color: #fff;}
+.emergency-medical-div-inner p{color: #fff;}

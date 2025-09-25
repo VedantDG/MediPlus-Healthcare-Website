@@ -1,0 +1,8 @@
+.footer{
+    bottom: 0% ;
+    border: 1px solid grey;
+    height: 50px;
+    text-align: center;
+    padding-top: 10px;
+    background-color: #1A76D1;
+}
